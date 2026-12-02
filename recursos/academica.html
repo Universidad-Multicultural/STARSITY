@@ -148,7 +148,7 @@
                 <div>
                     <h4>${item.titulo}</h4>
                     <p>${item.texto}</p>
-                    ${item.imagen ? `<img src="${new URL(item.imagen, "../index.html").href}" alt="${item.titulo}" style="max-width: 260px; border-radius: 8px; margin-top: 8px;">` : ""}
+                    ${item.imagen ? `<img src="${new URL(item.imagen, new URL("../", window.location.href)).href}" alt="${item.titulo}" style="max-width: 260px; border-radius: 8px; margin-top: 8px;">` : ""}
                 </div>
                 <div style="margin-top: 12px;">
                     <button type="button" class="btn-peligro" onclick="eliminarPublicacion(${idx})">Eliminar</button>
